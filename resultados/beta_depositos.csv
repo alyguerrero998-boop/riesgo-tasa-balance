@@ -1,0 +1,4 @@
+parametro,estimado,error_estandar,verdadero,verdadero_en_IC95
+beta (traspaso a la tasa de mercado),0.309,0.0037,0.3,False
+alfa (pp),0.0138,0.0286,0.1,False
+lambda (ajuste mensual),0.2578,0.0103,0.25,True

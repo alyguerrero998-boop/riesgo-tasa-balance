@@ -1,0 +1,2 @@
+a_mensual,a_anual,theta_pct,sigma_mensual_pp,n_sim,dNII_media,dNII_desv,dNII_p5,dNII_p1,dNII_es5,prob_dNII_negativo,dEVE_media,dEVE_desv,dEVE_p5,dEVE_p1,dEVE_es5,prob_dEVE_supera_umbral,dr12_media_pp,dr12_desv_pp,tasa_12m_p5_pct,tasa_12m_p95_pct
+0.0173,0.2077,9.3244,0.1881,20000,37.4296,66.1924,-71.551,-114.7326,-98.5679,0.288,-179.4278,252.1478,-611.1086,-793.1705,-723.692,0.0,0.3621,0.5944,6.7592,8.7046

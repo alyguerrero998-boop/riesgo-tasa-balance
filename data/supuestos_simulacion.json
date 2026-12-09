@@ -1,0 +1,77 @@
+{
+  "semilla": 20260115,
+  "tasa_mercado_final_pct": 7.3698,
+  "parametros_verdaderos_depositos": {
+    "beta": 0.3,
+    "alfa_pp": 0.1,
+    "lambda_mensual": 0.25
+  },
+  "curva_nelson_siegel": {
+    "tau_anios": 2.5,
+    "beta0_sobre_r0_pp": 1.8,
+    "beta2_pp": 0.8
+  },
+  "capital_contable_mdp": 20000,
+  "capital_nivel_1_mdp": 18000,
+  "prepago_hipotecario": {
+    "cpr_base": 0.05,
+    "sensibilidad_por_pp_de_baja": 2.0,
+    "cpr_maximo": 0.4,
+    "plazo_referencia_anios": 7
+  },
+  "modelo_nii": {
+    "valores_fijos": {
+      "tipo": "fijo",
+      "q": 0.03333333333333333,
+      "spread_nuevo_pp": 0.6
+    },
+    "valores_variables": {
+      "tipo": "variable",
+      "f": 1,
+      "spread_pp": 0.2
+    },
+    "comercial_1m": {
+      "tipo": "variable",
+      "f": 1,
+      "spread_pp": 2.5
+    },
+    "comercial_3m": {
+      "tipo": "variable",
+      "f": 3,
+      "spread_pp": 2.5
+    },
+    "consumo": {
+      "tipo": "fijo",
+      "q": 0.05555555555555555,
+      "spread_nuevo_pp": 20.0
+    },
+    "hipotecaria": {
+      "tipo": "fijo",
+      "q": 0.011904761904761904,
+      "spread_nuevo_pp": 3.5
+    },
+    "tarjeta": {
+      "tipo": "variable",
+      "f": 3,
+      "spread_pp": 29.0
+    },
+    "plazo": {
+      "tipo": "fijo",
+      "q": 0.16666666666666666,
+      "spread_nuevo_pp": -0.4
+    },
+    "mercado_dinero": {
+      "tipo": "variable",
+      "f": 1,
+      "spread_pp": 0.1
+    },
+    "bonos": {
+      "tipo": "fijo",
+      "q": 0.020833333333333332,
+      "spread_nuevo_pp": 1.2
+    },
+    "nmd": {
+      "tipo": "nmd"
+    }
+  }
+}

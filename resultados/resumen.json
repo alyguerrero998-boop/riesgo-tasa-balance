@@ -1,0 +1,325 @@
+{
+  "beta": {
+    "estimado": 0.30899277377993256,
+    "ee": 0.0037038021028421918,
+    "alfa_pp": 0.013820052204733453,
+    "lambda": 0.2577850338971626,
+    "sigma_residual_pp": 0.022754803328021617,
+    "r2": 0.8443992176686681,
+    "beta_largo_plazo_vs_corto": 0.30899277377993256
+  },
+  "brecha": [
+    {
+      "banda": "<= 1 m",
+      "activos": 38497.5,
+      "pasivos": 67625.0,
+      "brecha": -29127.5,
+      "brecha_acumulada": -29127.5
+    },
+    {
+      "banda": "1-3 m",
+      "activos": 39067.7,
+      "pasivos": 13250.0,
+      "brecha": 25817.7,
+      "brecha_acumulada": -3309.8
+    },
+    {
+      "banda": "3-6 m",
+      "activos": 8792.4,
+      "pasivos": 13875.0,
+      "brecha": -5082.6,
+      "brecha_acumulada": -8392.4
+    },
+    {
+      "banda": "6-12 m",
+      "activos": 15333.8,
+      "pasivos": 14750.0,
+      "brecha": 583.8,
+      "brecha_acumulada": -7808.7
+    },
+    {
+      "banda": "1-2 a",
+      "activos": 18717.7,
+      "pasivos": 7500.0,
+      "brecha": 11217.7,
+      "brecha_acumulada": 3409.0
+    },
+    {
+      "banda": "2-3 a",
+      "activos": 13979.9,
+      "pasivos": 12500.0,
+      "brecha": 1479.9,
+      "brecha_acumulada": 4888.9
+    },
+    {
+      "banda": "3-5 a",
+      "activos": 13254.9,
+      "pasivos": 20000.0,
+      "brecha": -6745.1,
+      "brecha_acumulada": -1856.2
+    },
+    {
+      "banda": "5-10 a",
+      "activos": 17499.4,
+      "pasivos": 22500.0,
+      "brecha": -5000.6,
+      "brecha_acumulada": -6856.9
+    },
+    {
+      "banda": "> 10 a",
+      "activos": 6856.9,
+      "pasivos": 0.0,
+      "brecha": 6856.9,
+      "brecha_acumulada": 0.0
+    }
+  ],
+  "brecha_12m": -7808.650512980485,
+  "eve_base": {
+    "EVE": 23388.72669802769,
+    "VP_activos": 183399.80822014582,
+    "VP_pasivos": 160011.08152211813,
+    "capital_nivel_1": 18000,
+    "umbral": 2700.0,
+    "activos_sensibles": 172000.0,
+    "pasivos_sensibles": 172000.0
+  },
+  "eve_escenarios": [
+    {
+      "escenario": "Paralelo al alza",
+      "EVE": 21817.7771,
+      "dEVE": -1570.9496,
+      "dEVE_pct_nivel1": -0.0873,
+      "cpr_hipotecario": 0.05,
+      "atipico": false
+    },
+    {
+      "escenario": "Paralelo a la baja",
+      "EVE": 24242.7226,
+      "dEVE": 853.9959,
+      "dEVE_pct_nivel1": 0.0474,
+      "cpr_hipotecario": 0.09,
+      "atipico": false
+    },
+    {
+      "escenario": "Empinamiento",
+      "EVE": 23108.0986,
+      "dEVE": -280.6281,
+      "dEVE_pct_nivel1": -0.0156,
+      "cpr_hipotecario": 0.05,
+      "atipico": false
+    },
+    {
+      "escenario": "Aplanamiento",
+      "EVE": 23245.9668,
+      "dEVE": -142.7599,
+      "dEVE_pct_nivel1": -0.0079,
+      "cpr_hipotecario": 0.0565,
+      "atipico": false
+    },
+    {
+      "escenario": "Corto al alza",
+      "EVE": 22652.6069,
+      "dEVE": -736.1198,
+      "dEVE_pct_nivel1": -0.0409,
+      "cpr_hipotecario": 0.05,
+      "atipico": false
+    },
+    {
+      "escenario": "Corto a la baja",
+      "EVE": 24017.5106,
+      "dEVE": 628.7839,
+      "dEVE_pct_nivel1": 0.0349,
+      "cpr_hipotecario": 0.0604,
+      "atipico": false
+    }
+  ],
+  "eve_maximo_perdida": -1570.949632534408,
+  "duracion": {
+    "D_activos": 1.692774579876234,
+    "D_pasivos": 1.4084055760735283,
+    "C_activos": 9.129207551346994,
+    "C_pasivos": 6.0530285299588575,
+    "brecha_duracion": 0.463981040578781,
+    "VP_activos": 183399.80822014582,
+    "VP_pasivos": 160011.08152211813,
+    "tabla": [
+      {
+        "choque_pb": -300.0,
+        "revaluacion_completa": 997.2,
+        "solo_duracion": 2552.8,
+        "duracion_y_convexidad": 2870.4,
+        "error_duracion_y_convexidad": 1873.2
+      },
+      {
+        "choque_pb": -200.0,
+        "revaluacion_completa": 854.0,
+        "solo_duracion": 1701.9,
+        "duracion_y_convexidad": 1843.0,
+        "error_duracion_y_convexidad": 989.0
+      },
+      {
+        "choque_pb": -100.0,
+        "revaluacion_completa": 522.1,
+        "solo_duracion": 850.9,
+        "duracion_y_convexidad": 886.2,
+        "error_duracion_y_convexidad": 364.1
+      },
+      {
+        "choque_pb": 100.0,
+        "revaluacion_completa": -817.0,
+        "solo_duracion": -850.9,
+        "duracion_y_convexidad": -815.7,
+        "error_duracion_y_convexidad": 1.3
+      },
+      {
+        "choque_pb": 200.0,
+        "revaluacion_completa": -1570.9,
+        "solo_duracion": -1701.9,
+        "duracion_y_convexidad": -1560.7,
+        "error_duracion_y_convexidad": 10.2
+      },
+      {
+        "choque_pb": 300.0,
+        "revaluacion_completa": -2268.7,
+        "solo_duracion": -2552.8,
+        "duracion_y_convexidad": -2235.2,
+        "error_duracion_y_convexidad": 33.5
+      }
+    ]
+  },
+  "nii_base": 18339.235271798323,
+  "nii_choques": [
+    {
+      "choque_pb": -300,
+      "dNII_simulacion": -490.2844,
+      "dNII_brecha": 282.8946,
+      "dNII_pct_nii": -0.0267,
+      "dNII_pct_nivel1": -0.0272
+    },
+    {
+      "choque_pb": -200,
+      "dNII_simulacion": -326.8563,
+      "dNII_brecha": 188.5964,
+      "dNII_pct_nii": -0.0178,
+      "dNII_pct_nivel1": -0.0182
+    },
+    {
+      "choque_pb": -100,
+      "dNII_simulacion": -163.4281,
+      "dNII_brecha": 94.2982,
+      "dNII_pct_nii": -0.0089,
+      "dNII_pct_nivel1": -0.0091
+    },
+    {
+      "choque_pb": 100,
+      "dNII_simulacion": 163.4281,
+      "dNII_brecha": -94.2982,
+      "dNII_pct_nii": 0.0089,
+      "dNII_pct_nivel1": 0.0091
+    },
+    {
+      "choque_pb": 200,
+      "dNII_simulacion": 326.8563,
+      "dNII_brecha": -188.5964,
+      "dNII_pct_nii": 0.0178,
+      "dNII_pct_nivel1": 0.0182
+    },
+    {
+      "choque_pb": 300,
+      "dNII_simulacion": 490.2844,
+      "dNII_brecha": -282.8946,
+      "dNII_pct_nii": 0.0267,
+      "dNII_pct_nivel1": 0.0272
+    }
+  ],
+  "nii_beta": [
+    {
+      "beta": 0.0,
+      "dNII_mas200": 800.7105,
+      "dNII_menos200": -800.7105
+    },
+    {
+      "beta": 0.15,
+      "dNII_mas200": 570.6788,
+      "dNII_menos200": -570.6788
+    },
+    {
+      "beta": 0.309,
+      "dNII_mas200": 326.8563,
+      "dNII_menos200": -326.8563
+    },
+    {
+      "beta": 0.6,
+      "dNII_mas200": -119.4163,
+      "dNII_menos200": 119.4163
+    },
+    {
+      "beta": 1.0,
+      "dNII_mas200": -732.8342,
+      "dNII_menos200": 732.8342
+    }
+  ],
+  "historica": {
+    "n_ventanas": 108,
+    "dr12_desv_pp": 2.0251227553766062,
+    "dr12_min_pp": -2.7625,
+    "dr12_max_pp": 3.726,
+    "dNII_p5": -255.75898771232278,
+    "dNII_peor": -297.3106970259396,
+    "dNII_media": 55.250283176472564,
+    "dEVE_p5": -1600.276012726089,
+    "dEVE_peor": -1657.172296253174,
+    "dEVE_media": -320.908745044978,
+    "prob_dEVE_supera_umbral": 0.0
+  },
+  "montecarlo_vs_historica": [
+    {
+      "metodo": "Vasicek (20000 trayectorias)",
+      "desv_dr12_pp": 0.594,
+      "dNII_p5": -71.551,
+      "dNII_peor": -229.724,
+      "dEVE_p5": -611.109,
+      "dEVE_peor": -1306.32
+    },
+    {
+      "metodo": "Historica (108 ventanas)",
+      "desv_dr12_pp": 2.025,
+      "dNII_p5": -255.759,
+      "dNII_peor": -297.311,
+      "dEVE_p5": -1600.276,
+      "dEVE_peor": -1657.172
+    }
+  ],
+  "montecarlo": {
+    "a_mensual": 0.017312320922420747,
+    "a_anual": 0.20774785106904897,
+    "theta_pct": 9.324370579554637,
+    "sigma_mensual_pp": 0.18813303206276014,
+    "n_sim": 20000,
+    "dNII_media": 37.42956387072199,
+    "dNII_desv": 66.19235464315632,
+    "dNII_p5": -71.55101767104097,
+    "dNII_p1": -114.73262654233324,
+    "dNII_es5": -98.5679484618186,
+    "prob_dNII_negativo": 0.28805,
+    "dEVE_media": -179.42784280242213,
+    "dEVE_desv": 252.1477758682047,
+    "dEVE_p5": -611.1086379937575,
+    "dEVE_p1": -793.1704685857562,
+    "dEVE_es5": -723.6919613979197,
+    "prob_dEVE_supera_umbral": 0.0,
+    "dr12_media_pp": 0.3620576880584058,
+    "dr12_desv_pp": 0.5943631934982746,
+    "tasa_12m_p5_pct": 6.759175512428467,
+    "tasa_12m_p95_pct": 8.704602625539977
+  },
+  "supuestos": {
+    "choque_paralelo": 0.02,
+    "choque_corto": 0.03,
+    "choque_largo": 0.015,
+    "umbral": 0.15,
+    "horizonte_meses": 12,
+    "r0_pct": 7.3698,
+    "d0_pct": 2.4753
+  }
+}
