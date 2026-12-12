@@ -33,8 +33,7 @@ La brecha de repreciación y la simulación con beta dan signos contrarios para 
 
 ## Documentación teórica
 
-El fundamento (por qué, para qué y cómo, con fórmulas y notación) está en [`docs/documento_teorico.pdf`](docs/documento_teorico.pdf). La misma versión en Word está en `docs/documento_teorico.docx`.
-
+El fundamento (por qué, para qué y cómo, con fórmulas y notación) un documento PDF que le pasé al correo
 ## Estructura del repositorio
 
 ```
