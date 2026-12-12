@@ -33,7 +33,8 @@ La brecha de repreciación y la simulación con beta dan signos contrarios para 
 
 ## Documentación teórica
 
-El fundamento (por qué, para qué y cómo, con fórmulas y notación) un documento PDF que le pasé al correo
+El fundamento (por qué, para qué y cómo, con fórmulas y notación) está en [`docs/Trabajo_del_Proyecto_3_Riesgo_de_tasa_de_balance.pdf`](docs/Trabajo_del_Proyecto_3_Riesgo_de_tasa_de_balance.pdf). La misma versión en Word está en `docs/Trabajo_del_Proyecto_3_Riesgo_de_tasa_de_balance.docx`.
+
 ## Estructura del repositorio
 
 ```
@@ -46,8 +47,8 @@ riesgo-tasa-balance/
 │   ├── curva_inicial.csv              curva cero Nelson-Siegel al 31-dic-2025
 │   └── supuestos_simulacion.json      parámetros verdaderos y supuestos de comportamiento
 ├── docs/
-│   ├── documento_teorico.pdf
-│   └── documento_teorico.docx
+│   ├── Trabajo_del_Proyecto_3_Riesgo_de_tasa_de_balance.pdf
+│   └── Trabajo_del_Proyecto_3_Riesgo_de_tasa_de_balance.docx
 ├── src/
 │   ├── generar_datos.py               genera los datos (semilla fija)
 │   └── analisis.py                    beta, brecha, EVE, duración, NII, Vasicek
